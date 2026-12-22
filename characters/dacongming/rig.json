@@ -1,33 +1,33 @@
 {
  "schema": 2,
  "modelName": "dacongming-test",
- "version": "0.1.0",
+ "version": "0.2.0",
  "canvasWidth": 864,
  "canvasHeight": 1152,
  "headPivot": [
-  432.0,
-  237
+  432,
+  234
  ],
  "neckPivot": [
-  432.0,
-  251
+  432,
+  256
  ],
  "eyeLCenter": [
-  466.0,
-  176.0
+  465.4,
+  175.4
  ],
  "eyeRCenter": [
-  396.5,
-  176.0
+  396.3,
+  175.4
  ],
  "mouthCenter": [
-  432.0,
-  219.5
+  431.2,
+  219.0
  ],
  "bust": false,
- "hairHang": 0.85,
+ "hairHang": 0.82,
  "faceTurn": {
-  "chinHeight": 0.98,
+  "chinHeight": 0.993,
   "hairModel": "analytic"
  },
  "parts": [
@@ -126,8 +126,8 @@
    "group": "head",
    "zIndex": 4,
    "pivot": [
-    432.0,
-    237
+    432,
+    234
    ],
    "meshCols": 14,
    "meshRows": 14,
@@ -148,8 +148,8 @@
    "group": "face",
    "zIndex": 5,
    "pivot": [
-    431.0,
-    194.0
+    430.3,
+    191.8
    ],
    "meshCols": 2,
    "meshRows": 2,
@@ -170,8 +170,8 @@
    "group": "face",
    "zIndex": 6,
    "pivot": [
-    396.5,
-    176.0
+    396.3,
+    175.4
    ],
    "meshCols": 8,
    "meshRows": 4,
@@ -192,8 +192,8 @@
    "group": "face",
    "zIndex": 7,
    "pivot": [
-    396.5,
-    176.0
+    396.3,
+    175.4
    ],
    "meshCols": 6,
    "meshRows": 6,
@@ -215,8 +215,8 @@
    "group": "face",
    "zIndex": 8,
    "pivot": [
-    396.5,
-    176.0
+    396.3,
+    175.4
    ],
    "meshCols": 4,
    "meshRows": 4,
@@ -238,8 +238,8 @@
    "group": "face",
    "zIndex": 9,
    "pivot": [
-    396.5,
-    176.0
+    396.3,
+    175.4
    ],
    "meshCols": 6,
    "meshRows": 2,
@@ -260,8 +260,8 @@
    "group": "face",
    "zIndex": 10,
    "pivot": [
-    396.5,
-    176.0
+    396.3,
+    175.4
    ],
    "meshCols": 8,
    "meshRows": 4,
@@ -282,8 +282,8 @@
    "group": "face",
    "zIndex": 11,
    "pivot": [
-    466.0,
-    176.0
+    465.4,
+    175.4
    ],
    "meshCols": 8,
    "meshRows": 4,
@@ -304,8 +304,8 @@
    "group": "face",
    "zIndex": 12,
    "pivot": [
-    466.0,
-    176.0
+    465.4,
+    175.4
    ],
    "meshCols": 6,
    "meshRows": 6,
@@ -327,8 +327,8 @@
    "group": "face",
    "zIndex": 13,
    "pivot": [
-    466.0,
-    176.0
+    465.4,
+    175.4
    ],
    "meshCols": 4,
    "meshRows": 4,
@@ -350,8 +350,8 @@
    "group": "face",
    "zIndex": 14,
    "pivot": [
-    466.0,
-    176.0
+    465.4,
+    175.4
    ],
    "meshCols": 6,
    "meshRows": 2,
@@ -372,8 +372,8 @@
    "group": "face",
    "zIndex": 15,
    "pivot": [
-    466.0,
-    176.0
+    465.4,
+    175.4
    ],
    "meshCols": 8,
    "meshRows": 4,
@@ -394,8 +394,8 @@
    "group": "face",
    "zIndex": 16,
    "pivot": [
-    432.0,
-    219.5
+    431.2,
+    219.0
    ],
    "meshCols": 8,
    "meshRows": 4,
@@ -416,8 +416,8 @@
    "group": "face",
    "zIndex": 17,
    "pivot": [
-    381.5,
-    135.0
+    382.9,
+    133.1
    ],
    "meshCols": 8,
    "meshRows": 2,
@@ -438,8 +438,8 @@
    "group": "face",
    "zIndex": 18,
    "pivot": [
-    481.5,
-    135.0
+    479.3,
+    133.1
    ],
    "meshCols": 8,
    "meshRows": 2,
@@ -504,7 +504,7 @@
    "group": "hair",
    "zIndex": 21,
    "pivot": [
-    431.5,
+    432,
     73.4
    ],
    "meshCols": 14,
@@ -526,8 +526,8 @@
    "group": "accessory",
    "zIndex": 22,
    "pivot": [
-    466.0,
-    140.5
+    466.3,
+    139.3
    ],
    "meshCols": 8,
    "meshRows": 8,
@@ -541,5 +541,11 @@
    "visible": true,
    "opacity": 1
   }
- ]
+ ],
+ "jawMesh": {
+  "dropPx": 8.29,
+  "pivotY": 213.47,
+  "width": 119.52,
+  "bottomY": 244
+ }
 }

@@ -1,1 +1,49 @@
-{"accent":"#D9A08F","assetBase":".","avatar":{"badgeStyle":"portrait","candidates":["avatar.png","parts/face_base.png"]},"creator":{"name":"老張"},"i18n":{"en":{"featureHint":"School uniform: twin tails, bangs and skirt sway as she moves, with blinking and expressions","keywords":"dacongming school uniform twin tails","name":"Dacongming","studioTitle":"Dacongming Studio","tagline":"Dacongming · 23 Parts"},"zh-CN":{"featureHint":"学生制服：双马尾、刘海与裙摆随动作摆动，支持眨眼与表情","keywords":"大聪明 dacongming 学生制服 双马尾","name":"大聪明","studioTitle":"大聪明 Studio","tagline":"大聪明 · 23 件"},"zh-TW":{"featureHint":"學生制服：雙馬尾、瀏海與裙襬隨動作擺動，支援眨眼與表情","keywords":"大聰明 dacongming 學生制服 雙馬尾","name":"大聰明","studioTitle":"大聰明 Studio","tagline":"大聰明 · 23 件"}},"id":"dacongming","license":"© 老張 — non-commercial test use only, see LICENSE.md","order":100,"render":{"bangsShadow":{"alpha":0.1,"offsetY":6}},"rig":"rig.json","schema":1}
+{
+ "accent": "#D9A08F",
+ "assetBase": ".",
+ "avatar": {
+  "badgeStyle": "portrait",
+  "candidates": [
+   "avatar.png",
+   "parts/face_base.png"
+  ]
+ },
+ "creator": {
+  "name": "老張"
+ },
+ "i18n": {
+  "en": {
+   "featureHint": "School uniform: twin tails, bangs and skirt sway as she moves, with blinking and expressions",
+   "keywords": "dacongming school uniform twin tails",
+   "name": "Dacongming",
+   "studioTitle": "Dacongming Studio",
+   "tagline": "Dacongming · 23 Parts"
+  },
+  "zh-CN": {
+   "featureHint": "学生制服：双马尾、刘海与裙摆随动作摆动，支持眨眼与表情",
+   "keywords": "大聪明 dacongming 学生制服 双马尾",
+   "name": "大聪明",
+   "studioTitle": "大聪明 Studio",
+   "tagline": "大聪明 · 23 件"
+  },
+  "zh-TW": {
+   "featureHint": "學生制服：雙馬尾、瀏海與裙襬隨動作擺動，支援眨眼與表情",
+   "keywords": "大聰明 dacongming 學生制服 雙馬尾",
+   "name": "大聰明",
+   "studioTitle": "大聰明 Studio",
+   "tagline": "大聰明 · 23 件"
+  }
+ },
+ "id": "dacongming",
+ "license": "© 老張 — non-commercial test use only, see LICENSE.md",
+ "order": 100,
+ "render": {
+  "bangsShadow": {
+   "alpha": 0.1,
+   "offsetY": 6
+  }
+ },
+ "rig": "rig.json",
+ "schema": 1,
+ "version": "1.1.0"
+}
